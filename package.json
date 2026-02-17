@@ -1,0 +1,21 @@
+{
+  "name": "3d-tech-visualizer",
+  "version": "1.0.0",
+  "description": "Premium 3D Image Carousel for Tech Store",
+  "scripts": {
+    "sass:watch": "sass --watch src/scss:dist",
+    "server": "live-server",
+    "dev": "concurrently \"npm run sass:watch\" \"npm run server\"",
+    "lint": "eslint src/**/*.js",
+    "format": "prettier --write \"src/**/*.{html,scss,js}\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "live-server": "^1.2.2",
+    "sass": "^1.70.0",
+    "eslint": "^8.56.0",
+    "prettier": "^3.2.4",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-prettier": "^5.1.3"
+  }
+}
